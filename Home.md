@@ -22,7 +22,7 @@ Se trató de crear una estructura organizada con paquetes nombrados de acuerdo a
 
 También se hizo en la mayoría de lo posible, usar una estandarización del código manteniendo un orden para que sea legible de forma sencilla. 
 
-Así tenemos a los siguientes paquetes: (Item descriptions coming soon :v)
+Así tenemos a los siguientes paquetes: _(Item descriptions coming soon :v)_
 
 * accesodatos (Data Access Object)
 * conexion
