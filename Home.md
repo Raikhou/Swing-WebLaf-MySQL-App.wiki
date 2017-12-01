@@ -1,4 +1,4 @@
-# Welcome to the Swing-LookAndFeel-NiceGUI wiki!
+# Welcome to the Swing-WebLaf-MySQL-App wiki!
 
 Este proyecto usa código java "puro" utilizando Swing, la única librería usada es WebLaf https://github.com/mgarin/weblaf - http://weblookandfeel.com/
 
