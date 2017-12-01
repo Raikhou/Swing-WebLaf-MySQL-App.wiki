@@ -4,7 +4,7 @@ Este proyecto usa código java "puro" utilizando Swing, la única librería usad
 
 ### 1. Configurar proyecto con MySQL o MariaDB:
 
-* El archivo de BackUp se hizo con la herramienta HeidiSQL, ejecutar el archivo **bgestor.sql** para restaurar la base de datos.
+* El archivo de BackUp se hizo con la herramienta HeidiSQL, ejecutar el archivo **bgestor.sql** para restaurar la base de datos. Enlace: https://mega.nz/#!JgFhRBhb!us7nOzyMaXRlh4DB-nJLn8hUAicyvPlxiW4IyLIfUBY
 * Ubicar el archivo de conexión en el **src** del proyecto: **src/conexion/clsConexionDS.java**
 * Edite o configure los datos de conexión.
 
